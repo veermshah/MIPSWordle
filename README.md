@@ -1,10 +1,12 @@
-# Welcome to Wordle!
+# MIPS Wordle
+
+Wordle written entirely in MIPS assembly, with sound effects for the welcome screen, wins and losses. It runs in the [MARS](https://dpetersanderson.github.io/) MIPS simulator. `dictionary.txt` holds the word list and `report.docx` is the project write-up.
 
 The objective of Wordle is to guess a 5-letter-word in 6 or less guesses. After each guess you will know whether each letter is in the target word or not - if the letter is in the target word, you will be told whether it’s in the right position in the target word or not.
 
 ## Getting Started
 
-1. Open MARS program.
+1. Open MARS.
 2. Click File, Open.
 3. Select [wordle_final.asm].
    
@@ -35,6 +37,9 @@ To play the game:
 - **Listen to the Program Output:** Keep in mind the position of letters
 - **Process of Elimination:** Use the incorrect guesses to eliminate incorrect letters
 
-# Happy Wordle-ing! P.S. Make sure to turn up your sound.
-- Jeremiah Boban, Veer Shah, Vasudev Nair, Sourish Pasula
+Turn your sound up.
+
+## Team
+
+Jeremiah Boban, Veer Shah, Vasudev Nair, Sourish Pasula
 
